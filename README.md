@@ -18,7 +18,7 @@ Windows 11 向けのキーボード・マウス操作自動化デスクトップ
 | 技術 | 用途 |
 |---|---|
 | [Electron](https://www.electronjs.org/) | デスクトップアプリフレームワーク |
-| [@nut-tree-fork/nut-js](https://github.com/nut-tree-fork/nut-js) | OS レベルのキー/マウス入力シミュレーション |
+| [@nut-tree-fork/nut-js](https://github.com/nut-tree/nut.js) | OS レベルのキー/マウス入力シミュレーション |
 | Plain HTML/CSS/JS | レンダラーUI |
 
 ## Requirements
