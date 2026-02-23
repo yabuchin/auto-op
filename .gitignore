@@ -1,0 +1,27 @@
+node_modules/
+dist/
+out/
+
+# Electron build output
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# Claude Code
+.claude/
